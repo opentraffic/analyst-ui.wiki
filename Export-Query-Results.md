@@ -21,7 +21,7 @@ The GeoJSON file includes a `FeatureCollection`, with attached `properties` to d
   ], 
   "properties": {
     "baselineTime": 1048, // Route time given speed limits; in seconds.
-    "trafficRouteTime": 1920.8845509009625, // Route time given measured traffic; in seconds.
+    "trafficRouteTime": 1920, // Route time given measured traffic; in seconds.
     "analysisMode": "ROUTE", // The type of analysis being exported: route or region.
     "analysisName": "Route A Weekday Morning Rush", // If a name is set in the UI, it's listed here. Useful to save notes.
     "date": {
@@ -100,7 +100,7 @@ Here is an example of a CSV export of a route query:
 
 | row_type      | baseline_route_time | traffic_route_time | osmlr_id     | average_speed_on_monday_at_hour_7 | average_speed_on_monday_at_hour_8 |
 |---------------|---------------------|--------------------|--------------|-----------------------------------|-----------------------------------|
-| route_summary | 1048                | 1839.256638        | --           | --                                | --                                |
+| route_summary | 1048                | 1839               | --           | --                                | --                                |
 | segment       | --                  |                    | 36344274850  | --                                | --                                |
 | segment       | --                  |                    | 978452062114 | --                                | --                                |
 | segment       | --                  |                    | 156833717097 | 28                                | 32                                |
