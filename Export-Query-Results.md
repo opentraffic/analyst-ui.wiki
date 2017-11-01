@@ -1,4 +1,4 @@
-Analyst UI can run simple queries from a web browser. To do more complex work with Open Traffic data, you may want to export your query results to a data file for further work using desktop software, including Microsoft Excel, Esri ArcGIS, QGIS, RStudio, and equivalents.
+Analyst UI can run simple queries from a web browser. To do more complex work with Open Traffic data, you may want to export your query results to a data file for further processing using desktop software, including Microsoft Excel, Esri ArcGIS, QGIS, RStudio, and equivalents.
 
 ## File Formats
 
@@ -26,14 +26,19 @@ The GeoJSON file includes a `FeatureCollection`, with attached `properties` to d
     "analysisName": "Route A Weekday Morning Rush", // If a name is set in the UI, it's listed here. Useful to save notes.
     "date": {
       "year": 2017, // Year of data included in this query.
-      "week": "32", // Week of that year included in this query; starts with "01" as the first week of the year.
-      "dayFilter": [ // Range (inclusive) of days-of-week included in this query.
-        0, // First day-of-the-week included in the query; 0 is Monday.
-        5  // Last day-of-the-week included in the query; 5 is Friday.
+      "week": "33", // Week of that year included in this query; starts with 1 as the first week of the year.
+      "days": [ // Days of that week selected.
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
       ],
-      "hourFilter": [ // Range (inclusive) of hours-of-day included in this query.
-        6,  // Starts with the 6 a.m. hour
-        9   // Ends with the 9 a.m. hour
+      "hours": [ // Hours of those days selected; in 24-hour time.
+        6,
+        7,
+        8,
+        9
       ]
     }
   }
