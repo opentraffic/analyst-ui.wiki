@@ -20,8 +20,8 @@ The GeoJSON file includes a `FeatureCollection`, with attached `properties` to d
     ... // Each segment is listed here. They are removed from this example to save space.
   ], 
   "properties": {
-    "baselineTime": 1048,
-    "trafficRouteTime": 1920.8845509009625,
+    "baselineTime": 1048, // Route time given speed limits; in seconds.
+    "trafficRouteTime": 1920.8845509009625, // Route time given measured traffic; in seconds.
     "analysisMode": "ROUTE", // The type of analysis being exported: route or region.
     "analysisName": "Route A Weekday Morning Rush", // If a name is set in the UI, it's listed here. Useful to save notes.
     "date": {
@@ -40,41 +40,115 @@ The GeoJSON file includes a `FeatureCollection`, with attached `properties` to d
 }
 ```
 
+The geometry for each segment in the query will be included as a GeoJSON `Feature`, enabling GIS software to draw a map of the roadways. Each `Feature` has properties that include the segment's OSMLR ID and mean speeds at selected days/hours. Here is an example of one of the segment `Feature`s that is included in the above route query:
 
-
-
-The geometry for each segment in the query will be included as a GeoJSON `Feature`, enabling GIS software to draw a map of the roadways. Also attached to each segment `Feature` are a set of properties. Properties include the OSMLR ID for the segment, mean speed across all selected days/hours, mean speeds during each of the selected days/hours.
-
-Properties are also attached to the overall `FeatureCollection` to describe the query. 
-
-When exporting a route query, properties will also be attached to the overall `FeatureCollection`. Overall properties include 
-
-Here is an example GeoJSON export of a "route" query, with annotations:
-
-```json
-{
-  "type": "FeatureCollection",
-  "features": 
-  "properties": {
-    "analysisMode": "route",
-    "analyisName": "",
-    "date": {
-      "startDate": 1502089200000,
-      "endDate": 1502693999999,
-      "dateRange": {
-        "rangeStart": "2017-07-31T07:00:00.000Z",
-        "rangeEnd": "2017-10-02T07:00:00.000Z"
+```javascript
+    {
+      "type": "Feature",
+      "geometry": { // Geometry that can be used to draw this segment on a map using GIS software.
+        "type": "LineString",
+        "coordinates": [
+          [
+            121.025955,
+            14.618477
+          ],
+          [
+            121.026504,
+            14.617617
+          ]
+        ]
       },
-      "dayFilter": null,
-      "hourFilter": null,
-      "year": 2017,
-      "week": "32"
+      "properties": {
+        "id": {
+          "ends_segment": false,
+          "begin_percent": 0,
+          "end_percent": 1,
+          "segment_id": 156833717097,
+          "starts_segment": false
+        },
+        "osmlr_id": 156833717097, // The ID for this OSMLR segment. Can be used to match with other data.
+        "speed": 25.933333333333334, // Mean speed on this segment across all selected days/hours; in KPH.
+        "speedByHour": [ // Mean speed on this segment at each selected days/hours.
+          {
+            "dayOfWeek": 1, // 
+            "hourOfDay": 7,
+            "speedThisHour": 24
+          },
+          {
+            "dayOfWeek": 1,
+            "hourOfDay": 8,
+            "speedThisHour": 19
+          },
+          {
+            "dayOfWeek": 1,
+            "hourOfDay": 9,
+            "speedThisHour": 23
+          },
+          {
+            "dayOfWeek": 2,
+            "hourOfDay": 7,
+            "speedThisHour": 26
+          },
+          {
+            "dayOfWeek": 2,
+            "hourOfDay": 8,
+            "speedThisHour": 26
+          },
+          {
+            "dayOfWeek": 2,
+            "hourOfDay": 9,
+            "speedThisHour": 24
+          },
+          {
+            "dayOfWeek": 3,
+            "hourOfDay": 7,
+            "speedThisHour": 31
+          },
+          {
+            "dayOfWeek": 3,
+            "hourOfDay": 8,
+            "speedThisHour": 28
+          },
+          {
+            "dayOfWeek": 3,
+            "hourOfDay": 9,
+            "speedThisHour": 25
+          },
+          {
+            "dayOfWeek": 4,
+            "hourOfDay": 7,
+            "speedThisHour": 31
+          },
+          {
+            "dayOfWeek": 4,
+            "hourOfDay": 8,
+            "speedThisHour": 30
+          },
+          {
+            "dayOfWeek": 4,
+            "hourOfDay": 9,
+            "speedThisHour": 24
+          },
+          {
+            "dayOfWeek": 5,
+            "hourOfDay": 7,
+            "speedThisHour": 30
+          },
+          {
+            "dayOfWeek": 5,
+            "hourOfDay": 8,
+            "speedThisHour": 26
+          },
+          {
+            "dayOfWeek": 5,
+            "hourOfDay": 9,
+            "speedThisHour": 22
+          }
+        ]
+      }
     },
-    "baselineTime": 1048,
-    "trafficRouteTime": 1659.797780464478
-  }
-}
 ```
+
 
 
 
