@@ -104,3 +104,7 @@ Here is an example of a CSV export of a route query:
 | segment       | --                  |                    | 36344274850  | --                                | --                                |
 | segment       | --                  |                    | 978452062114 | --                                | --                                |
 | segment       | --                  |                    | 156833717097 | 28                                | 32                                |
+
+When exporting a route query as CSV, there is an initial row with `row_type` = `route_summary`. This includes `baseline_route_time`, which is the route time given speed limits; in seconds, and `traffic_route_time`, which is route time given measured traffic; in seconds.
+
+Each row with `row_type` = `segment` describes a roadway segment along the route or within the region. `osmlr_id` provides the OSMLR ID for the segment, for cross-referencing across CSV and GeoJSON exports or with another source of data associated with OSMLR segments. Remaining columns give average speeds (in KPH) at the query's selected days/hours. For example, `average_speed_on_monday_at_hour_7` gives the average speed on Monday at 7 a.m. Hours are in 24-hour notation.
