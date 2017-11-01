@@ -91,3 +91,16 @@ The geometry for each segment in the query will be included as a GeoJSON `Featur
 ```
 
 ## CSV Contents
+
+Both route and region queries can be exported to a CSV file, for sharing and use in spreadsheet and statistical analysis software. CSV files do not include segment geometries for drawing on maps; rather, the entries in the CSV file include OSMLR IDs for each segment. Those IDs will match the IDs used in GeoJSON exports, so it's possible to work with both GeoJSON and CSV exports together.
+
+CSV is a text format that represents a table. Each row is on its own line, and each column is separated by a comma character. It can easily be imported into Excel or other spreadsheet software. If necessary, specify `,` as the delimiter character and `\n` ("new line") as the row break character.
+
+Here is an example of a CSV export of a route query:
+
+| row_type      | baseline_route_time | traffic_route_time | osmlr_id     | average_speed_on_monday_at_hour_7 | average_speed_on_monday_at_hour_8 |
+|---------------|---------------------|--------------------|--------------|-----------------------------------|-----------------------------------|
+| route_summary | 1048                | 1839.256638        | --           | --                                | --                                |
+| segment       | --                  |                    | 36344274850  | --                                | --                                |
+| segment       | --                  |                    | 978452062114 | --                                | --                                |
+| segment       | --                  |                    | 156833717097 | 28                                | 32                                |
