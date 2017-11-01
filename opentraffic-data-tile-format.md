@@ -1,1 +1,1 @@
-See https://github.com/opentraffic/datastore/blob/master/public_data_extracts.md
+See https://github.com/opentraffic/datastore/blob/master/docs/public_data_extracts.md
