@@ -1,8 +1,13 @@
 This wiki is where documentation is kept on how to use Analyst UI.
 
-## User Documentation Contents
+## Documentation Contents
 
 - [Export Query Results](https://github.com/opentraffic/analyst-ui/wiki/Export-Query-Results) in order to generate a GeoJSON or a CSV file for use in your own GIS, spreadsheet, or statistics software
+
+## For More Help
+
+- Direct questions about access and usage to your World Bank contact
+- Report software bugs by [opening an issue on this repository](https://github.com/opentraffic/analyst-ui/issues/new)
 
 ## See Instead
 
