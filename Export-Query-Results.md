@@ -13,7 +13,7 @@ Both route and region queries can be exported to a GeoJSON file, for sharing and
 
 The GeoJSON file includes a `FeatureCollection`, with attached `properties` to describe the route or region query. Here is an example of a GeoJSON export for a route query, with annotations:
 
-```javascript
+```json
 {
   "type": "FeatureCollection",
   "features": [
