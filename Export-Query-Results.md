@@ -26,7 +26,7 @@ The GeoJSON file includes a `FeatureCollection`, with attached `properties` to d
     "analysisName": "Route A Weekday Morning Rush", // If a name is set in the UI, it's listed here. Useful to save notes.
     "date": {
       "year": 2017, // Year of data included in this query.
-      "week": "33", // Week of that year included in this query; starts with 1 as the first week of the year.
+      "week": 33, // Week of that year included in this query; starts with 1 as the first week of the year.
       "days": [ // Days of that week selected.
         "monday",
         "tuesday",
