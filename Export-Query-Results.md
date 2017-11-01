@@ -79,71 +79,7 @@ The geometry for each segment in the query will be included as a GeoJSON `Featur
             "hourOfDay": 8,
             "speedThisHour": 19
           },
-          {
-            "dayOfWeek": 1,
-            "hourOfDay": 9,
-            "speedThisHour": 23
-          },
-          {
-            "dayOfWeek": 2,
-            "hourOfDay": 7,
-            "speedThisHour": 26
-          },
-          {
-            "dayOfWeek": 2,
-            "hourOfDay": 8,
-            "speedThisHour": 26
-          },
-          {
-            "dayOfWeek": 2,
-            "hourOfDay": 9,
-            "speedThisHour": 24
-          },
-          {
-            "dayOfWeek": 3,
-            "hourOfDay": 7,
-            "speedThisHour": 31
-          },
-          {
-            "dayOfWeek": 3,
-            "hourOfDay": 8,
-            "speedThisHour": 28
-          },
-          {
-            "dayOfWeek": 3,
-            "hourOfDay": 9,
-            "speedThisHour": 25
-          },
-          {
-            "dayOfWeek": 4,
-            "hourOfDay": 7,
-            "speedThisHour": 31
-          },
-          {
-            "dayOfWeek": 4,
-            "hourOfDay": 8,
-            "speedThisHour": 30
-          },
-          {
-            "dayOfWeek": 4,
-            "hourOfDay": 9,
-            "speedThisHour": 24
-          },
-          {
-            "dayOfWeek": 5,
-            "hourOfDay": 7,
-            "speedThisHour": 30
-          },
-          {
-            "dayOfWeek": 5,
-            "hourOfDay": 8,
-            "speedThisHour": 26
-          },
-          {
-            "dayOfWeek": 5,
-            "hourOfDay": 9,
-            "speedThisHour": 22
-          }
+          ... // More entries removed to save space in this example.
         ]
       }
     },
