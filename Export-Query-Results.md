@@ -75,9 +75,9 @@ The geometry for each segment in the query will be included as a GeoJSON `Featur
         "speed": 25.933333333333334, // Mean speed on this segment across all selected days/hours; in KPH.
         "speedByHour": [ // Mean speed on this segment at each selected days/hours.
           {
-            "dayOfWeek": 1, // 
-            "hourOfDay": 7,
-            "speedThisHour": 24
+            "dayOfWeek": 1, // The day of week this particular mean speed represents; 1 = Monday
+            "hourOfDay": 7, // The particular hour of that day with this mean speed; 24-hour time.
+            "speedThisHour": 24 // Mean speed during this particular hour; KPH.
           },
           {
             "dayOfWeek": 1,
@@ -89,9 +89,5 @@ The geometry for each segment in the query will be included as a GeoJSON `Featur
       }
     },
 ```
-
-
-
-
 
 ## CSV Contents
